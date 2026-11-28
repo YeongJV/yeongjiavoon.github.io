@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" role="img" aria-labelledby="title desc">
   <title id="title">Yeong Jia Voon Virtual Developer Avatar</title>
-  <desc id="desc">Minimalist light Y2K stylized developer avatar with headphones, glasses, and chrome accents</desc>
+  <desc id="desc">Minimalist light Y2K stylized girl developer avatar with long dark hair, star hair clip, headphones, glasses, and chrome accents</desc>
   <defs>
     <linearGradient id="skyBg" x1="0%" y1="0%" x2="100%" y2="100%">
       <stop offset="0%" stop-color="#EFF6FF" />
@@ -12,13 +12,18 @@
       <stop offset="50%" stop-color="#C4B5FD" />
       <stop offset="100%" stop-color="#67E8F9" />
     </linearGradient>
+    <linearGradient id="hair" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1E293B" />
+      <stop offset="55%" stop-color="#273449" />
+      <stop offset="100%" stop-color="#1E293B" />
+    </linearGradient>
     <linearGradient id="hoodie" x1="0%" y1="0%" x2="100%" y2="100%">
       <stop offset="0%" stop-color="#1E293B" />
       <stop offset="100%" stop-color="#334155" />
     </linearGradient>
     <linearGradient id="lens" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#BAE6FD" stop-opacity="0.55" />
-      <stop offset="100%" stop-color="#DDD6FE" stop-opacity="0.35" />
+      <stop offset="0%" stop-color="#BAE6FD" stop-opacity="0.52" />
+      <stop offset="100%" stop-color="#DDD6FE" stop-opacity="0.34" />
     </linearGradient>
     <pattern id="grid" width="20" height="20" patternUnits="userSpaceOnUse">
       <path d="M 20 0 L 0 0 0 20" fill="none" stroke="#94A3B8" stroke-width="0.6" stroke-opacity="0.24" />
@@ -33,6 +38,133 @@
   <circle cx="200" cy="196" r="134" fill="#FFFFFF" fill-opacity="0.7" stroke="url(#chrome)" stroke-width="2.5" />
   <ellipse cx="200" cy="198" rx="164" ry="48" transform="rotate(-14 200 198)" fill="none" stroke="#60A5FA" stroke-width="1.6" stroke-dasharray="7 6" opacity="0.7" />
 
+  <!-- Long Flowing Back Hair -->
+  <path
+    d="M122 162 C104 208 94 268 98 334 C112 344 132 342 146 332 L156 290 L244 290 L254 332 C268 342 288 344 302 334 C306 268 296 208 278 162 C268 104 238 88 200 88 C162 88 132 104 122 162 Z"
+    fill="url(#hair)"
+    stroke="#0F172A"
+    stroke-width="2.5"
+    stroke-linejoin="round"
+  />
+  <path d="M114 244 C109 278 110 308 116 326" fill="none" stroke="#64748B" stroke-width="1.8" stroke-linecap="round" opacity="0.45" />
+  <path d="M286 244 C291 278 290 308 284 326" fill="none" stroke="#64748B" stroke-width="1.8" stroke-linecap="round" opacity="0.45" />
+
+  <!-- Shoulders / Hoodie -->
+  <path d="M108 352 C114 292 148 264 200 264 C252 264 286 292 292 352 Z" fill="url(#hoodie)" stroke="#0F172A" stroke-width="2.5" />
+  <path d="M168 266 L200 296 L232 266" fill="none" stroke="url(#chrome)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+  <!-- Hoodie drawstrings -->
+  <line x1="185" y1="286" x2="185" y2="326" stroke="#E2E8F0" stroke-width="2.2" stroke-linecap="round" />
+  <line x1="215" y1="286" x2="215" y2="326" stroke="#E2E8F0" stroke-width="2.2" stroke-linecap="round" />
+  <circle cx="185" cy="328" r="2.3" fill="url(#chrome)" />
+  <circle cx="215" cy="328" r="2.3" fill="url(#chrome)" />
+
+  <!-- Front Shoulder Hair Locks -->
+  <path
+    d="M134 204 C124 244 124 286 136 318 C148 306 152 276 150 242 C148 224 144 210 134 204 Z"
+    fill="url(#hair)"
+    stroke="#0F172A"
+    stroke-width="2.3"
+    stroke-linejoin="round"
+  />
+  <path
+    d="M266 204 C276 244 276 286 264 318 C252 306 248 276 250 242 C252 224 256 210 266 204 Z"
+    fill="url(#hair)"
+    stroke="#0F172A"
+    stroke-width="2.3"
+    stroke-linejoin="round"
+  />
+
+  <!-- Neck -->
+  <rect x="186" y="232" width="28" height="36" rx="13" fill="#F8DEC8" stroke="#0F172A" stroke-width="2.4" />
+  <path d="M188 244 Q200 252 212 244" fill="none" stroke="#E2B99E" stroke-width="3.2" stroke-linecap="round" opacity="0.7" />
+
+  <!-- Face (Soft Tapered Oval) -->
+  <path
+    d="M142 156 C142 124 166 112 200 112 C234 112 258 124 258 156 C258 198 238 242 200 244 C162 242 142 198 142 156 Z"
+    fill="#FBE5D2"
+    stroke="#0F172A"
+    stroke-width="2.5"
+  />
+
+  <!-- Face-Framing Side Locks -->
+  <path
+    d="M138 152 C133 186 138 220 153 246 C147 218 148 188 151 162 Z"
+    fill="url(#hair)"
+    stroke="#0F172A"
+    stroke-width="2.2"
+    stroke-linejoin="round"
+  />
+  <path
+    d="M262 152 C267 186 262 220 247 246 C253 218 252 188 249 162 Z"
+    fill="url(#hair)"
+    stroke="#0F172A"
+    stroke-width="2.2"
+    stroke-linejoin="round"
+  />
+
+  <!-- Crown Hair & Wispy Side-Swept Bangs -->
+  <path
+    d="M134 168 C132 114 162 94 200 94 C238 94 268 114 266 168 C258 146 244 134 226 130 C222 142 214 148 205 150 C209 139 206 132 198 128 C190 140 179 147 166 149 C172 138 174 132 174 128 C156 134 142 146 134 168 Z"
+    fill="url(#hair)"
+    stroke="#0F172A"
+    stroke-width="2.4"
+    stroke-linejoin="round"
+  />
+  <!-- Hair Crown Highlight -->
+  <path d="M164 112 C186 104 214 104 236 112" fill="none" stroke="#94A3B8" stroke-width="2.4" stroke-linecap="round" opacity="0.55" />
+
+  <!-- Headphones Band (arching cleanly over crown) -->
+  <path d="M122 174 C122 57 278 57 278 174" fill="none" stroke="#1E293B" stroke-width="10" stroke-linecap="round" />
+  <path d="M122 174 C122 57 278 57 278 174" fill="none" stroke="url(#chrome)" stroke-width="4" stroke-linecap="round" />
+
+  <!-- Headphone Cups -->
+  <rect x="110" y="162" width="22" height="46" rx="11" fill="url(#chrome)" stroke="#0F172A" stroke-width="2.4" />
+  <rect x="268" y="162" width="22" height="46" rx="11" fill="url(#chrome)" stroke="#0F172A" stroke-width="2.4" />
+  <line x1="117" y1="174" x2="117" y2="196" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" opacity="0.7" />
+  <line x1="283" y1="174" x2="283" y2="196" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" opacity="0.7" />
+
+  <!-- Cute Y2K Chrome Star Hair Clip -->
+  <path
+    d="M238 117 L240.5 123.5 L247 126 L240.5 128.5 L238 135 L235.5 128.5 L229 126 L235.5 123.5 Z"
+    fill="url(#chrome)"
+    stroke="#0F172A"
+    stroke-width="1.3"
+    stroke-linejoin="round"
+  />
+
+  <!-- Soft Arched Eyebrows -->
+  <path d="M162 162 Q174 157 186 161" fill="none" stroke="#1E293B" stroke-width="2" stroke-linecap="round" />
+  <path d="M214 161 Q226 157 238 162" fill="none" stroke="#1E293B" stroke-width="2" stroke-linecap="round" />
+
+  <!-- Expressive Eyes & Winged Lashes -->
+  <ellipse cx="174" cy="183" rx="5.2" ry="5.6" fill="#0F172A" />
+  <ellipse cx="226" cy="183" rx="5.2" ry="5.6" fill="#0F172A" />
+  <!-- Eye catchlights -->
+  <circle cx="175.8" cy="181" r="1.8" fill="#FFFFFF" />
+  <circle cx="172.5" cy="185.2" r="0.9" fill="#FFFFFF" />
+  <circle cx="227.8" cy="181" r="1.8" fill="#FFFFFF" />
+  <circle cx="224.5" cy="185.2" r="0.9" fill="#FFFFFF" />
+  <!-- Eyelashes -->
+  <path d="M165 178 Q174 173 182 178" fill="none" stroke="#0F172A" stroke-width="2.2" stroke-linecap="round" />
+  <path d="M166 179 L161 175" fill="none" stroke="#0F172A" stroke-width="2" stroke-linecap="round" />
+  <path d="M218 178 Q226 173 235 178" fill="none" stroke="#0F172A" stroke-width="2.2" stroke-linecap="round" />
+  <path d="M234 179 L239 175" fill="none" stroke="#0F172A" stroke-width="2" stroke-linecap="round" />
+
+  <!-- Sleek Rounded Y2K Glasses -->
+  <rect x="150" y="168" width="46" height="30" rx="12" fill="url(#lens)" stroke="#0F172A" stroke-width="2.1" />
+  <rect x="204" y="168" width="46" height="30" rx="12" fill="url(#lens)" stroke="#0F172A" stroke-width="2.1" />
+  <path d="M196 181 Q200 179 204 181" fill="none" stroke="#0F172A" stroke-width="2.1" stroke-linecap="round" />
+  <!-- Lens glare -->
+  <line x1="159" y1="175" x2="169" y2="189" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" opacity="0.75" />
+  <line x1="213" y1="175" x2="223" y2="189" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" opacity="0.75" />
+
+  <!-- Subtle Nose, Rosy Blush & Friendly Smile -->
+  <path d="M198 197 Q200 200 202 197" fill="none" stroke="#C89B82" stroke-width="1.6" stroke-linecap="round" />
+  <ellipse cx="160" cy="204" rx="9" ry="4.5" fill="#FDA4AF" opacity="0.52" />
+  <ellipse cx="240" cy="204" rx="9" ry="4.5" fill="#FDA4AF" opacity="0.52" />
+  <path d="M189 214 Q200 223 211 214" fill="none" stroke="#0F172A" stroke-width="2.3" stroke-linecap="round" />
+  <path d="M193 217 Q200 221 207 217" fill="none" stroke="#FB7185" stroke-width="1.6" stroke-linecap="round" opacity="0.55" />
+
   <!-- Floating Code Tags -->
   <g font-family="'JetBrains Mono', ui-monospace, monospace" font-size="13" font-weight="600" fill="#475569">
     <rect x="42" y="72" width="56" height="26" rx="13" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.3" />
@@ -45,50 +177,6 @@
   <!-- Sparkles -->
   <path d="M320 74 L325 90 L341 95 L325 100 L320 116 L315 100 L299 95 L315 90 Z" fill="url(#chrome)" stroke="#1E293B" stroke-width="1.4" />
   <path d="M74 282 L77 291 L86 294 L77 297 L74 306 L71 297 L62 294 L71 291 Z" fill="#FFFFFF" stroke="#475569" stroke-width="1.3" />
-
-  <!-- Shoulders / Hoodie -->
-  <path d="M98 352 C104 286 142 260 200 260 C258 260 296 286 302 352 Z" fill="url(#hoodie)" stroke="#0F172A" stroke-width="2.5" />
-  <path d="M164 264 L200 296 L236 264" fill="none" stroke="url(#chrome)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
-  <!-- Hoodie drawstrings -->
-  <line x1="184" y1="286" x2="184" y2="328" stroke="#E2E8F0" stroke-width="2.2" stroke-linecap="round" />
-  <line x1="216" y1="286" x2="216" y2="328" stroke="#E2E8F0" stroke-width="2.2" stroke-linecap="round" />
-
-  <!-- Neck -->
-  <rect x="182" y="232" width="36" height="36" rx="14" fill="#F8DEC8" stroke="#0F172A" stroke-width="2.4" />
-
-  <!-- Headphones Band -->
-  <path d="M126 176 C126 112 274 112 274 176" fill="none" stroke="#1E293B" stroke-width="10" stroke-linecap="round" />
-  <path d="M126 176 C126 112 274 112 274 176" fill="none" stroke="url(#chrome)" stroke-width="4" stroke-linecap="round" />
-
-  <!-- Ears / Headphone Cups -->
-  <rect x="112" y="164" width="22" height="46" rx="11" fill="url(#chrome)" stroke="#0F172A" stroke-width="2.4" />
-  <rect x="266" y="164" width="22" height="46" rx="11" fill="url(#chrome)" stroke="#0F172A" stroke-width="2.4" />
-
-  <!-- Face -->
-  <rect x="136" y="122" width="128" height="126" rx="58" fill="#FBE5D2" stroke="#0F172A" stroke-width="2.5" />
-
-  <!-- Hair (Modern clean parted dark hair) -->
-  <path d="M132 164 C132 114 166 96 204 96 C244 96 268 118 268 164 C256 142 238 134 218 136 C206 138 196 146 184 138 C166 128 144 140 132 164 Z" fill="#1E293B" stroke="#0F172A" stroke-width="2.4" stroke-linejoin="round" />
-  <path d="M168 114 C188 106 218 106 238 116" fill="none" stroke="#64748B" stroke-width="2" stroke-linecap="round" opacity="0.6" />
-
-  <!-- Eyes & Glasses -->
-  <circle cx="174" cy="182" r="4.5" fill="#0F172A" />
-  <circle cx="226" cy="182" r="4.5" fill="#0F172A" />
-  <circle cx="175.5" cy="180.5" r="1.4" fill="#FFFFFF" />
-  <circle cx="227.5" cy="180.5" r="1.4" fill="#FFFFFF" />
-
-  <!-- Sleek Y2K Glasses -->
-  <rect x="150" y="168" width="44" height="28" rx="9" fill="url(#lens)" stroke="#0F172A" stroke-width="2.2" />
-  <rect x="206" y="168" width="44" height="28" rx="9" fill="url(#lens)" stroke="#0F172A" stroke-width="2.2" />
-  <line x1="194" y1="181" x2="206" y2="181" stroke="#0F172A" stroke-width="2.2" />
-  <!-- Lens glare -->
-  <line x1="158" y1="175" x2="168" y2="188" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" opacity="0.75" />
-  <line x1="214" y1="175" x2="224" y2="188" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" opacity="0.75" />
-
-  <!-- Soft blush & friendly smile -->
-  <ellipse cx="160" cy="202" rx="8" ry="4" fill="#FDA4AF" opacity="0.4" />
-  <ellipse cx="240" cy="202" rx="8" ry="4" fill="#FDA4AF" opacity="0.4" />
-  <path d="M188 212 Q200 222 212 212" fill="none" stroke="#0F172A" stroke-width="2.4" stroke-linecap="round" />
 
   <!-- Mini Pixel Cursor -->
   <path d="M312 184 L312 208 L319 202 L325 213 L329 211 L323 200 L331 199 Z" fill="#FFFFFF" stroke="#0F172A" stroke-width="1.6" stroke-linejoin="round" />
