@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" role="img" aria-labelledby="title desc">
+  <title id="title">Yeong Jia Voon Virtual Developer Avatar</title>
+  <desc id="desc">Minimalist light Y2K stylized developer avatar with headphones, glasses, and chrome accents</desc>
+  <defs>
+    <linearGradient id="skyBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#EFF6FF" />
+      <stop offset="50%" stop-color="#E0F2FE" />
+      <stop offset="100%" stop-color="#F3E8FF" />
+    </linearGradient>
+    <linearGradient id="chrome" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#93C5FD" />
+      <stop offset="50%" stop-color="#C4B5FD" />
+      <stop offset="100%" stop-color="#67E8F9" />
+    </linearGradient>
+    <linearGradient id="hoodie" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1E293B" />
+      <stop offset="100%" stop-color="#334155" />
+    </linearGradient>
+    <linearGradient id="lens" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#BAE6FD" stop-opacity="0.55" />
+      <stop offset="100%" stop-color="#DDD6FE" stop-opacity="0.35" />
+    </linearGradient>
+    <pattern id="grid" width="20" height="20" patternUnits="userSpaceOnUse">
+      <path d="M 20 0 L 0 0 0 20" fill="none" stroke="#94A3B8" stroke-width="0.6" stroke-opacity="0.24" />
+    </pattern>
+  </defs>
+
+  <!-- Background -->
+  <rect width="400" height="400" fill="url(#skyBg)" />
+  <rect width="400" height="400" fill="url(#grid)" />
+
+  <!-- Y2K Orbital Halo -->
+  <circle cx="200" cy="196" r="134" fill="#FFFFFF" fill-opacity="0.7" stroke="url(#chrome)" stroke-width="2.5" />
+  <ellipse cx="200" cy="198" rx="164" ry="48" transform="rotate(-14 200 198)" fill="none" stroke="#60A5FA" stroke-width="1.6" stroke-dasharray="7 6" opacity="0.7" />
+
+  <!-- Floating Code Tags -->
+  <g font-family="'JetBrains Mono', ui-monospace, monospace" font-size="13" font-weight="600" fill="#475569">
+    <rect x="42" y="72" width="56" height="26" rx="13" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.3" />
+    <text x="70" y="89" text-anchor="middle">&lt;/&gt;</text>
+
+    <rect x="302" y="294" width="60" height="26" rx="13" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.3" />
+    <text x="332" y="311" text-anchor="middle">YJV</text>
+  </g>
+
+  <!-- Sparkles -->
+  <path d="M320 74 L325 90 L341 95 L325 100 L320 116 L315 100 L299 95 L315 90 Z" fill="url(#chrome)" stroke="#1E293B" stroke-width="1.4" />
+  <path d="M74 282 L77 291 L86 294 L77 297 L74 306 L71 297 L62 294 L71 291 Z" fill="#FFFFFF" stroke="#475569" stroke-width="1.3" />
+
+  <!-- Shoulders / Hoodie -->
+  <path d="M98 352 C104 286 142 260 200 260 C258 260 296 286 302 352 Z" fill="url(#hoodie)" stroke="#0F172A" stroke-width="2.5" />
+  <path d="M164 264 L200 296 L236 264" fill="none" stroke="url(#chrome)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+  <!-- Hoodie drawstrings -->
+  <line x1="184" y1="286" x2="184" y2="328" stroke="#E2E8F0" stroke-width="2.2" stroke-linecap="round" />
+  <line x1="216" y1="286" x2="216" y2="328" stroke="#E2E8F0" stroke-width="2.2" stroke-linecap="round" />
+
+  <!-- Neck -->
+  <rect x="182" y="232" width="36" height="36" rx="14" fill="#F8DEC8" stroke="#0F172A" stroke-width="2.4" />
+
+  <!-- Headphones Band -->
+  <path d="M126 176 C126 112 274 112 274 176" fill="none" stroke="#1E293B" stroke-width="10" stroke-linecap="round" />
+  <path d="M126 176 C126 112 274 112 274 176" fill="none" stroke="url(#chrome)" stroke-width="4" stroke-linecap="round" />
+
+  <!-- Ears / Headphone Cups -->
+  <rect x="112" y="164" width="22" height="46" rx="11" fill="url(#chrome)" stroke="#0F172A" stroke-width="2.4" />
+  <rect x="266" y="164" width="22" height="46" rx="11" fill="url(#chrome)" stroke="#0F172A" stroke-width="2.4" />
+
+  <!-- Face -->
+  <rect x="136" y="122" width="128" height="126" rx="58" fill="#FBE5D2" stroke="#0F172A" stroke-width="2.5" />
+
+  <!-- Hair (Modern clean parted dark hair) -->
+  <path d="M132 164 C132 114 166 96 204 96 C244 96 268 118 268 164 C256 142 238 134 218 136 C206 138 196 146 184 138 C166 128 144 140 132 164 Z" fill="#1E293B" stroke="#0F172A" stroke-width="2.4" stroke-linejoin="round" />
+  <path d="M168 114 C188 106 218 106 238 116" fill="none" stroke="#64748B" stroke-width="2" stroke-linecap="round" opacity="0.6" />
+
+  <!-- Eyes & Glasses -->
+  <circle cx="174" cy="182" r="4.5" fill="#0F172A" />
+  <circle cx="226" cy="182" r="4.5" fill="#0F172A" />
+  <circle cx="175.5" cy="180.5" r="1.4" fill="#FFFFFF" />
+  <circle cx="227.5" cy="180.5" r="1.4" fill="#FFFFFF" />
+
+  <!-- Sleek Y2K Glasses -->
+  <rect x="150" y="168" width="44" height="28" rx="9" fill="url(#lens)" stroke="#0F172A" stroke-width="2.2" />
+  <rect x="206" y="168" width="44" height="28" rx="9" fill="url(#lens)" stroke="#0F172A" stroke-width="2.2" />
+  <line x1="194" y1="181" x2="206" y2="181" stroke="#0F172A" stroke-width="2.2" />
+  <!-- Lens glare -->
+  <line x1="158" y1="175" x2="168" y2="188" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" opacity="0.75" />
+  <line x1="214" y1="175" x2="224" y2="188" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" opacity="0.75" />
+
+  <!-- Soft blush & friendly smile -->
+  <ellipse cx="160" cy="202" rx="8" ry="4" fill="#FDA4AF" opacity="0.4" />
+  <ellipse cx="240" cy="202" rx="8" ry="4" fill="#FDA4AF" opacity="0.4" />
+  <path d="M188 212 Q200 222 212 212" fill="none" stroke="#0F172A" stroke-width="2.4" stroke-linecap="round" />
+
+  <!-- Mini Pixel Cursor -->
+  <path d="M312 184 L312 208 L319 202 L325 213 L329 211 L323 200 L331 199 Z" fill="#FFFFFF" stroke="#0F172A" stroke-width="1.6" stroke-linejoin="round" />
+</svg>

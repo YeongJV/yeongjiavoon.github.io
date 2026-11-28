@@ -1,0 +1,628 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="ice">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Yeong Jia Voon — Software Engineering Student · Full-Stack</title>
+  <meta
+    name="description"
+    content="Portfolio of Yeong Jia Voon — Software Engineering student at Universiti Tunku Abdul Rahman (expected 2027), building full-stack web, mobile, cloud, and AI-powered applications. Available for freelance projects."
+  />
+  <link rel="icon" type="image/svg+xml" href="./assets/avatar.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <!-- Ambient Y2K pixel grid + pastel chrome auras -->
+  <div class="bg-grid" aria-hidden="true"></div>
+  <div class="bg-aura bg-aura--primary" aria-hidden="true"></div>
+  <div class="bg-aura bg-aura--secondary" aria-hidden="true"></div>
+
+  <!-- Top Navigation / Minimalist OS Bar -->
+  <header class="topbar">
+    <div class="container topbar__inner">
+      <a href="#top" class="brand" aria-label="Yeong Jia Voon home">
+        <span class="brand__orb" aria-hidden="true"></span>
+        <span class="brand__text">YJV.OS</span>
+        <span class="brand__tag">v2.7</span>
+      </a>
+
+      <nav class="nav" id="site-nav" aria-label="Primary navigation">
+        <a href="#about" class="nav__link" data-section="about">About</a>
+        <a href="#skills" class="nav__link" data-section="skills">Skills</a>
+        <a href="#projects" class="nav__link" data-section="projects">Projects</a>
+        <a href="#contact" class="nav__link" data-section="contact">Contact</a>
+      </nav>
+
+      <div class="topbar__right">
+        <div class="theme-switcher" role="group" aria-label="Y2K Chrome Accent Theme">
+          <button type="button" class="theme-dot theme-dot--ice is-active" data-theme="ice" title="Ice Cyan Chrome" aria-label="Ice Cyan theme"></button>
+          <button type="button" class="theme-dot theme-dot--lilac" data-theme="lilac" title="Iridescent Lilac" aria-label="Iridescent Lilac theme"></button>
+          <button type="button" class="theme-dot theme-dot--mint" data-theme="mint" title="Mint Silver" aria-label="Mint Silver theme"></button>
+        </div>
+
+        <button type="button" class="cmd-trigger" id="cmd-open" aria-label="Open quick command palette">
+          <span>CMD</span>
+          <kbd>⌘K</kbd>
+        </button>
+
+        <div class="status-pill" title="Open to freelance projects">
+          <span class="status-pill__dot" aria-hidden="true"></span>
+          <span>FREELANCE: OPEN</span>
+        </div>
+
+        <button
+          type="button"
+          class="menu-btn"
+          id="menu-toggle"
+          aria-expanded="false"
+          aria-controls="site-nav"
+          aria-label="Toggle navigation menu"
+        >
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="top" class="container main-content">
+    <!-- Hero Section -->
+    <section class="hero reveal" aria-labelledby="hero-name">
+      <div class="hero__copy">
+        <div class="eyebrow">
+          <span class="eyebrow__sparkle" aria-hidden="true">✦</span>
+          <span>SOFTWARE ENGINEERING STUDENT · FULL-STACK</span>
+        </div>
+
+        <h1 id="hero-name" class="hero__title">Yeong Jia Voon</h1>
+
+        <p class="hero__meta">
+          <span>Bachelor of Software Engineering (Honours)</span>
+          <span class="sep" aria-hidden="true">/</span>
+          <span>Universiti Tunku Abdul Rahman</span>
+          <span class="sep" aria-hidden="true">/</span>
+          <span>Class of 2027</span>
+        </p>
+
+        <p class="hero__bio">
+          Software Engineering student with hands-on experience developing full-stack web, mobile, cloud, and
+          AI-powered applications through academic projects. Skilled in JavaScript, TypeScript, React Native,
+          Next.js, Node.js, AWS, MySQL, and REST APIs. Experienced in AI integration, database development, and
+          software testing, with strong problem-solving and teamwork skills. Eager to build reliable,
+          user-focused solutions and learn new technologies.
+        </p>
+
+        <div class="hero__badges">
+          <span class="chip chip--highlight">
+            <span class="chip__icon" aria-hidden="true">◈</span>
+            Available for Freelance Projects
+          </span>
+          <span class="chip">
+            <span class="chip__icon" aria-hidden="true">⌖</span>
+            Kajang, Selangor, Malaysia
+          </span>
+        </div>
+
+        <div class="hero__actions">
+          <a href="#contact" class="btn btn--primary">
+            <span>Start a Freelance Project</span>
+            <span aria-hidden="true">→</span>
+          </a>
+          <a
+            href="https://github.com/YeongJV"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="btn btn--ghost"
+          >
+            GitHub ↗
+          </a>
+          <a
+            href="https://www.linkedin.com/in/jia-voon-yeong"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="btn btn--ghost"
+          >
+            LinkedIn ↗
+          </a>
+        </div>
+      </div>
+
+      <!-- Interactive Virtual Avatar Window -->
+      <aside class="window avatar-window" id="avatar-card" aria-label="Interactive virtual avatar">
+        <div class="window__bar">
+          <div class="window__dots" aria-hidden="true">
+            <span></span><span></span><span></span>
+          </div>
+          <span class="window__title">AVATAR_YJV.SVG</span>
+          <span class="window__glyph" aria-hidden="true">✦</span>
+        </div>
+
+        <div class="avatar-window__frame" id="avatar-tilt">
+          <div class="avatar-window__sheen" aria-hidden="true"></div>
+          <img
+            src="./assets/avatar.svg"
+            alt="Yeong Jia Voon virtual developer avatar"
+            class="avatar-window__img"
+            width="400"
+            height="400"
+          />
+          <button
+            type="button"
+            class="avatar-mood-btn"
+            id="avatar-mood-btn"
+            title="Click to switch avatar status"
+          >
+            <span class="avatar-mood-btn__dot" aria-hidden="true"></span>
+            <span id="avatar-mood-label">&lt;/&gt; CODING</span>
+          </button>
+        </div>
+
+        <div class="avatar-speech" id="avatar-speech" aria-live="polite">
+          Shipping full-stack web, mobile &amp; AI apps.
+        </div>
+
+        <div class="avatar-window__footer">
+          <span class="mono-label">KAJANG, MY</span>
+          <span class="mono-label" id="myt-clock">MYT --:--</span>
+        </div>
+      </aside>
+    </section>
+
+    <!-- About & Freelance Focus -->
+    <section id="about" class="section reveal" aria-labelledby="about-heading">
+      <div class="window" data-window>
+        <div class="window__bar">
+          <div class="window__dots">
+            <button type="button" class="win-dot win-dot--collapse" data-collapse title="Minimize or restore window" aria-label="Minimize or restore About window"></button>
+            <span class="win-dot"></span>
+            <span class="win-dot"></span>
+          </div>
+          <span class="window__title">ABOUT_ME.TXT</span>
+          <span class="window__glyph" aria-hidden="true">01</span>
+        </div>
+
+        <div class="window__body about-grid">
+          <div class="about-card">
+            <p class="section-kicker">EDUCATION &amp; FOCUS</p>
+            <h2 id="about-heading" class="section-title">Building clean, dependable software from front to back.</h2>
+            <p class="muted">
+              Currently pursuing a <strong>Bachelor of Software Engineering (Honours)</strong> at
+              <strong>Universiti Tunku Abdul Rahman</strong> (expected graduation <strong>2027</strong>). I enjoy
+              turning ideas into well-structured, tested applications across web, mobile, and cloud.
+            </p>
+          </div>
+
+          <div class="about-services">
+            <p class="section-kicker">FREELANCE CAPABILITIES</p>
+            <ul class="service-list">
+              <li>
+                <span class="service-list__tag">01</span>
+                <div>
+                  <strong>Full-Stack Web Apps</strong>
+                  <p>Responsive interfaces with Next.js &amp; TypeScript backed by Node.js REST APIs.</p>
+                </div>
+              </li>
+              <li>
+                <span class="service-list__tag">02</span>
+                <div>
+                  <strong>Mobile &amp; AI Integration</strong>
+                  <p>Cross-platform React Native apps and practical AI-powered workflows.</p>
+                </div>
+              </li>
+              <li>
+                <span class="service-list__tag">03</span>
+                <div>
+                  <strong>Cloud, Databases &amp; QA</strong>
+                  <p>MySQL schema design, AWS deployment, and structured software testing.</p>
+                </div>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills Matrix -->
+    <section id="skills" class="section reveal" aria-labelledby="skills-heading">
+      <div class="window" data-window>
+        <div class="window__bar">
+          <div class="window__dots">
+            <button type="button" class="win-dot win-dot--collapse" data-collapse title="Minimize or restore window" aria-label="Minimize or restore Skills window"></button>
+            <span class="win-dot"></span>
+            <span class="win-dot"></span>
+          </div>
+          <span class="window__title">TECH_STACK.SYS</span>
+          <span class="window__glyph" aria-hidden="true">02</span>
+        </div>
+
+        <div class="window__body">
+          <div class="section-head">
+            <div>
+              <p class="section-kicker">TOOLKIT · CLICK ANY SKILL</p>
+              <h2 id="skills-heading" class="section-title">Skills &amp; Technologies</h2>
+            </div>
+
+            <div class="filter-tabs" role="tablist" aria-label="Filter skills by category">
+              <button type="button" class="filter-tab is-active" data-filter="all" role="tab" aria-selected="true">
+                All
+              </button>
+              <button type="button" class="filter-tab" data-filter="frontend" role="tab" aria-selected="false">
+                Web &amp; Mobile
+              </button>
+              <button type="button" class="filter-tab" data-filter="backend" role="tab" aria-selected="false">
+                Backend &amp; Data
+              </button>
+              <button type="button" class="filter-tab" data-filter="cloud" role="tab" aria-selected="false">
+                Cloud, AI &amp; QA
+              </button>
+            </div>
+          </div>
+
+          <div class="skills-grid" id="skills-grid">
+            <button type="button" class="skill-pill is-selected" data-category="frontend" data-note="Core language for interactive web UIs, client logic, and full-stack tooling.">
+              <span class="skill-pill__cat">Web</span>
+              <strong>JavaScript</strong>
+            </button>
+            <button type="button" class="skill-pill" data-category="frontend" data-note="Type-safe frontend and backend codebases for reliable, maintainable apps.">
+              <span class="skill-pill__cat">Web</span>
+              <strong>TypeScript</strong>
+            </button>
+            <button type="button" class="skill-pill" data-category="frontend" data-note="Server-rendered and static React applications with clean routing and fast UX.">
+              <span class="skill-pill__cat">Framework</span>
+              <strong>Next.js</strong>
+            </button>
+            <button type="button" class="skill-pill" data-category="frontend" data-note="Cross-platform iOS & Android mobile interfaces backed by REST APIs.">
+              <span class="skill-pill__cat">Mobile</span>
+              <strong>React Native</strong>
+            </button>
+            <button type="button" class="skill-pill" data-category="backend" data-note="Scalable backend services, API endpoints, and server-side business logic.">
+              <span class="skill-pill__cat">Runtime</span>
+              <strong>Node.js</strong>
+            </button>
+            <button type="button" class="skill-pill" data-category="backend" data-note="Clean HTTP endpoint design, JSON contracts, and client-server integration.">
+              <span class="skill-pill__cat">API</span>
+              <strong>REST APIs</strong>
+            </button>
+            <button type="button" class="skill-pill" data-category="backend" data-note="Relational schema modeling, SQL queries, and structured data persistence.">
+              <span class="skill-pill__cat">Database</span>
+              <strong>MySQL</strong>
+            </button>
+            <button type="button" class="skill-pill" data-category="backend" data-note="Object-oriented software engineering, scheduling logic, and academic systems.">
+              <span class="skill-pill__cat">OOP</span>
+              <strong>Java</strong>
+            </button>
+            <button type="button" class="skill-pill" data-category="cloud" data-note="Cloud hosting, storage, and deployment workflows for modern web & mobile apps.">
+              <span class="skill-pill__cat">Cloud</span>
+              <strong>AWS</strong>
+            </button>
+            <button type="button" class="skill-pill" data-category="cloud" data-note="Connecting LLM/AI capabilities into practical, user-facing features.">
+              <span class="skill-pill__cat">AI</span>
+              <strong>AI Integration</strong>
+            </button>
+            <button type="button" class="skill-pill" data-category="cloud" data-note="Designing normalized schemas, relationships, and reliable query patterns.">
+              <span class="skill-pill__cat">Data</span>
+              <strong>Database Development</strong>
+            </button>
+            <button type="button" class="skill-pill" data-category="cloud" data-note="Verifying correctness, edge cases, and usability across full-stack releases.">
+              <span class="skill-pill__cat">Quality</span>
+              <strong>Software Testing</strong>
+            </button>
+          </div>
+
+          <div class="skill-inspector" id="skill-inspector" aria-live="polite">
+            <span class="skill-inspector__tag">INFO</span>
+            <span id="skill-inspector-text">JavaScript — Core language for interactive web UIs, client logic, and full-stack tooling.</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects Showcase -->
+    <section id="projects" class="section reveal" aria-labelledby="projects-heading">
+      <div class="window" data-window>
+        <div class="window__bar">
+          <div class="window__dots">
+            <button type="button" class="win-dot win-dot--collapse" data-collapse title="Minimize or restore window" aria-label="Minimize or restore Projects window"></button>
+            <span class="win-dot"></span>
+            <span class="win-dot"></span>
+          </div>
+          <span class="window__title">PROJECTS.DIR</span>
+          <span class="window__glyph" aria-hidden="true">03</span>
+        </div>
+
+        <div class="window__body">
+          <div class="section-head">
+            <div>
+              <p class="section-kicker">SELECTED WORK</p>
+              <h2 id="projects-heading" class="section-title">Projects &amp; Experience</h2>
+            </div>
+            <a
+              href="https://github.com/YeongJV?tab=repositories"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="text-link"
+            >
+              View all on GitHub ↗
+            </a>
+          </div>
+
+          <div class="projects-grid">
+            <article class="project-card" data-project="food-delivery">
+              <div class="project-card__top">
+                <span class="project-card__index">PRJ_01</span>
+                <span class="project-card__badge">Public Repo</span>
+              </div>
+              <h3 class="project-card__title">Food Delivery Order Scheduling</h3>
+              <p class="project-card__desc">
+                Java-based order scheduling project on GitHub focused on organizing and managing delivery order
+                workflows with clean object-oriented structure.
+              </p>
+              <div class="project-card__tags">
+                <span>Java</span>
+                <span>Scheduling</span>
+                <span>OOP</span>
+              </div>
+              <div class="project-card__links">
+                <button type="button" class="inspect-btn" data-inspect="food-delivery">Inspect ✦</button>
+                <a
+                  href="https://github.com/YeongJV/food-delivery-order-scheduling"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  Repository ↗
+                </a>
+              </div>
+            </article>
+
+            <article class="project-card" data-project="fullstack-ai">
+              <div class="project-card__top">
+                <span class="project-card__index">PRJ_02</span>
+                <span class="project-card__badge project-card__badge--muted">Academic Focus</span>
+              </div>
+              <h3 class="project-card__title">Full-Stack Web &amp; AI Solutions</h3>
+              <p class="project-card__desc">
+                Academic full-stack web applications built with Next.js, Node.js, MySQL, and AI integration—focused on
+                clean REST APIs and user-friendly interfaces.
+              </p>
+              <div class="project-card__tags">
+                <span>Next.js</span>
+                <span>Node.js</span>
+                <span>MySQL</span>
+                <span>AI Integration</span>
+              </div>
+              <div class="project-card__links">
+                <button type="button" class="inspect-btn" data-inspect="fullstack-ai">Inspect ✦</button>
+                <a href="https://github.com/YeongJV" target="_blank" rel="noopener noreferrer">
+                  GitHub ↗
+                </a>
+              </div>
+            </article>
+
+            <article class="project-card" data-project="mobile-cloud">
+              <div class="project-card__top">
+                <span class="project-card__index">PRJ_03</span>
+                <span class="project-card__badge project-card__badge--muted">Academic Focus</span>
+              </div>
+              <h3 class="project-card__title">Mobile &amp; Cloud Applications</h3>
+              <p class="project-card__desc">
+                Cross-platform React Native &amp; TypeScript apps connected to AWS-backed services, supported by
+                database development and software testing.
+              </p>
+              <div class="project-card__tags">
+                <span>React Native</span>
+                <span>TypeScript</span>
+                <span>AWS</span>
+                <span>Testing</span>
+              </div>
+              <div class="project-card__links">
+                <button type="button" class="inspect-btn" data-inspect="mobile-cloud">Inspect ✦</button>
+                <a href="https://github.com/YeongJV" target="_blank" rel="noopener noreferrer">
+                  GitHub ↗
+                </a>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section reveal" aria-labelledby="contact-heading">
+      <div class="window contact-window" data-window>
+        <div class="window__bar">
+          <div class="window__dots">
+            <button type="button" class="win-dot win-dot--collapse" data-collapse title="Minimize or restore window" aria-label="Minimize or restore Contact window"></button>
+            <span class="win-dot"></span>
+            <span class="win-dot"></span>
+          </div>
+          <span class="window__title">CONTACT.MSG</span>
+          <span class="window__glyph" aria-hidden="true">04</span>
+        </div>
+
+        <div class="window__body contact-grid">
+          <div class="contact-left">
+            <div class="contact-intro">
+              <p class="section-kicker">GET IN TOUCH</p>
+              <h2 id="contact-heading" class="section-title">Open to freelance projects &amp; collaborations.</h2>
+              <p class="muted">
+                Have a web, mobile, or AI-powered idea you'd like help building? Reach out directly or compose a quick
+                project inquiry below.
+              </p>
+            </div>
+
+            <div class="contact-cards">
+              <div class="contact-item">
+                <div class="contact-item__icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                    <rect x="3" y="5" width="18" height="14" rx="2" />
+                    <path d="m3 7 9 6 9-6" />
+                  </svg>
+                </div>
+                <div class="contact-item__content">
+                  <span class="contact-item__label">Email</span>
+                  <a href="mailto:jiavoony@gmail.com" class="contact-item__value">jiavoony@gmail.com</a>
+                </div>
+                <button type="button" class="copy-btn" data-copy="jiavoony@gmail.com">Copy</button>
+              </div>
+
+              <div class="contact-item">
+                <div class="contact-item__icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                    <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.8 19.8 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.12 4.18 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.12.9.34 1.78.65 2.62a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.46-1.22a2 2 0 0 1 2.11-.45c.84.31 1.72.53 2.62.65A2 2 0 0 1 22 16.92z" />
+                  </svg>
+                </div>
+                <div class="contact-item__content">
+                  <span class="contact-item__label">Phone</span>
+                  <a href="tel:+60182545041" class="contact-item__value">018-2545041</a>
+                </div>
+                <button type="button" class="copy-btn" data-copy="018-2545041">Copy</button>
+              </div>
+
+              <div class="contact-item">
+                <div class="contact-item__icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                    <path d="M12 21s-6-5.33-6-10a6 6 0 1 1 12 0c0 4.67-6 10-6 10z" />
+                    <circle cx="12" cy="11" r="2.2" />
+                  </svg>
+                </div>
+                <div class="contact-item__content">
+                  <span class="contact-item__label">Location</span>
+                  <span class="contact-item__value">Kajang, Selangor, Malaysia</span>
+                </div>
+              </div>
+
+              <div class="contact-links-row">
+                <a
+                  href="https://www.linkedin.com/in/jia-voon-yeong"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="social-pill"
+                >
+                  <span>LinkedIn</span>
+                  <span class="mono-label">in/jia-voon-yeong ↗</span>
+                </a>
+                <a
+                  href="https://github.com/YeongJV"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="social-pill"
+                >
+                  <span>GitHub</span>
+                  <span class="mono-label">@YeongJV ↗</span>
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Interactive Quick Inquiry Builder -->
+          <form class="inquiry-box" id="inquiry-form">
+            <div class="inquiry-box__head">
+              <span class="mono-label">QUICK_INQUIRY.FORM</span>
+              <span class="mono-label">NO-BACKEND READY</span>
+            </div>
+
+            <label class="field">
+              <span class="field__label">Your Name</span>
+              <input type="text" id="inq-name" class="field__input" placeholder="e.g. Alex Tan" required />
+            </label>
+
+            <div class="field">
+              <span class="field__label">Project Type</span>
+              <div class="topic-pills" id="topic-pills" role="group" aria-label="Project type">
+                <button type="button" class="topic-pill is-active" data-topic="Full-Stack Web App">Web App</button>
+                <button type="button" class="topic-pill" data-topic="Mobile App (React Native)">Mobile App</button>
+                <button type="button" class="topic-pill" data-topic="AI Integration">AI Integration</button>
+                <button type="button" class="topic-pill" data-topic="Freelance Consultation">Other</button>
+              </div>
+            </div>
+
+            <label class="field">
+              <span class="field__label">Project Brief</span>
+              <textarea
+                id="inq-message"
+                class="field__input field__textarea"
+                rows="3"
+                placeholder="Tell me a little about what you'd like to build..."
+                required
+              ></textarea>
+            </label>
+
+            <div class="inquiry-box__actions">
+              <button type="submit" class="btn btn--primary">Open Email Draft ↗</button>
+              <button type="button" class="btn btn--ghost" id="inq-copy">Copy Message</button>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="container footer">
+    <span>© <span id="year">2026</span> Yeong Jia Voon · Minimalist Y2K Edition</span>
+    <a href="#top" class="text-link">Back to top ↑</a>
+  </footer>
+
+  <!-- Project Inspector Modal -->
+  <div class="modal-backdrop" id="project-modal" hidden>
+    <div class="window modal-window" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+      <div class="window__bar">
+        <div class="window__dots" aria-hidden="true">
+          <span></span><span></span><span></span>
+        </div>
+        <span class="window__title" id="modal-file">PROJECT_INFO.EXE</span>
+        <button type="button" class="modal-close" id="modal-close" aria-label="Close modal">✕</button>
+      </div>
+      <div class="window__body modal-body">
+        <span class="project-card__badge" id="modal-badge">Project</span>
+        <h3 class="modal-title" id="modal-title">Project Title</h3>
+        <p class="muted" id="modal-desc"></p>
+        <div class="modal-highlights">
+          <p class="section-kicker">FOCUS &amp; CAPABILITIES</p>
+          <ul id="modal-points"></ul>
+        </div>
+        <div class="project-card__tags" id="modal-tags"></div>
+        <div class="modal-actions">
+          <a id="modal-link" href="https://github.com/YeongJV" target="_blank" rel="noopener noreferrer" class="btn btn--primary">
+            Open on GitHub ↗
+          </a>
+          <button type="button" class="btn btn--ghost" id="modal-close-btn">Close</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Command Palette Modal (Ctrl/Cmd + K) -->
+  <div class="modal-backdrop" id="cmd-modal" hidden>
+    <div class="window cmd-window" role="dialog" aria-modal="true" aria-label="Quick command palette">
+      <div class="window__bar">
+        <div class="window__dots" aria-hidden="true">
+          <span></span><span></span><span></span>
+        </div>
+        <span class="window__title">NAVIGATE.EXE</span>
+        <button type="button" class="modal-close" id="cmd-close" aria-label="Close command palette">✕</button>
+      </div>
+      <div class="cmd-body">
+        <input
+          type="text"
+          id="cmd-input"
+          class="cmd-input"
+          placeholder="Type a command or section (e.g. projects, email, theme)..."
+          autocomplete="off"
+        />
+        <ul class="cmd-list" id="cmd-list" role="listbox"></ul>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast notification -->
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+
+  <script src="./script.js"></script>
+</body>
+</html>
